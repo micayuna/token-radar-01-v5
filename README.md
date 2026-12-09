@@ -1,5 +1,9 @@
 # TOKEN RADAR v5
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/micayuna/token-radar-01-v5/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/micayuna/token-radar-01-v5/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 [Token Radar bounty](https://make.fun/bounty/token-radar-01) · [Leaderboard](https://make.fun/api/competitions/token-radar-01/leaderboard) · [Submissions](https://make.fun/api/submissions/)
 
 A token launch radar: it reads a sealed DefiLlama snapshot (758 protocols, snapshot 2026-11-14, floor $50,000,000, watchlist 40), ranks the 198 pre-token protocols by implied launch value, and gives each one a concrete 7-step farm plan with costs and times. Every number is computed from the snapshot itself — no protocol name is hardcoded, and the model shows its own homework on the dashboard.
